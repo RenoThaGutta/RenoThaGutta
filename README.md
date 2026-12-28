@@ -1,5 +1,19 @@
 # Reno Sims
 
-I build software that connects useful interfaces with real backend systems. My focus is full-stack development, automation, secure integrations, and turning ideas into working products.
+**Full-stack developer | Web applications, integrations & automation**
 
-Currently building Neon Parish, a community platform with Discord authentication, member profiles and collaborative creator workflows, and The Paddock, an automotive simulation project. I also develop Python-based Discord tooling.
+I build end-to-end applications, from responsive interfaces and backend services to authentication, data storage and deployment.
+
+### Selected projects
+
+- **[Neon Parish](https://neonparishrp.online/)** — Community platform with Discord OAuth, persistent member profiles and creator workflows.
+- **[EmbedForge](https://github.com/RenoThaGutta/EmbedForge)** — Python Discord application with interactive tools, SQLite persistence and feature gating.
+- **The Paddock** — Automotive simulation project in active development.
+
+### Technologies used in my projects
+
+Python · JavaScript · HTML/CSS · SQLite · Discord APIs · OAuth · Docker · Git
+
+### Engineering approach
+
+Readable code, meaningful commits, automated tests, security-conscious integrations and repeatable releases.
