@@ -1,6 +1,6 @@
 # Reno Sims
 
-**Full-stack developer | Web applications, integrations & automation**
+**Web applications, integrations & automation.. all of it**
 
 I build end-to-end applications, from responsive interfaces and backend services to authentication, data storage and deployment.
 
